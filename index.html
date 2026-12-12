@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ЗАВОЗ ТЕСТ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" id="bg"></div>
+<main class="app">
+
+  <section id="start" class="screen active">
+    <div class="sticker s1">🦇</div><div class="sticker s2">🥤</div><div class="sticker s3">🥊</div>
+    <h1 class="logo">ЗАВОЗ<br><span>ТЕСТ</span></h1>
+    <p class="sub">18 вопросов. 0 шансов спрятаться. Ты правда в теме? 🔥</p>
+    <div class="hero-emoji">🌅🧃🏍️🧺</div>
+    <button class="btn big" id="startBtn">НАЧАТЬ ТЕСТ</button>
+  </section>
+
+  <section id="quiz" class="screen">
+    <div class="top">
+      <span id="counter">Вопрос 1 из 18</span>
+      <span id="pct">0%</span>
+    </div>
+    <div class="bar"><div id="barFill"></div></div>
+    <div class="card" id="card">
+      <div class="scene" id="scene"></div>
+      <h2 id="qtext"></h2>
+      <div id="answers"></div>
+      <div id="textWrap" hidden>
+        <input id="textInput" type="text" placeholder="Впиши слова через запятую" autocomplete="off" autocapitalize="off">
+      </div>
+    </div>
+    <button class="btn" id="nextBtn" disabled>ДАЛЕЕ</button>
+  </section>
+
+  <section id="result" class="screen">
+    <div class="trophy" id="trophy">🏆</div>
+    <div class="score"><span id="scoreNum">0</span><small>/18</small></div>
+    <div class="percent" id="percent">0%</div>
+    <p class="verdict" id="verdict"></p>
+    <button class="btn" id="shareBtn">ПОДЕЛИТЬСЯ РЕЗУЛЬТАТОМ</button>
+    <button class="btn alt" id="againBtn">ПРОЙТИ ЗАНОВО</button>
+    <div class="toast" id="toast"></div>
+  </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
